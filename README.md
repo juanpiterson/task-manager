@@ -25,7 +25,7 @@ docker compose version
 From the project directory:
 
 ```bash
-cd /home/piterson/projects/task-manager
+cd /path/to/task-manager
 cp .env.example .env
 ```
 
